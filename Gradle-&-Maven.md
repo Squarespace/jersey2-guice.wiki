@@ -1,3 +1,5 @@
+Go to [search.maven.org](http://search.maven.org) and search for `g:"com.squarespace.jersey2-guice" AND a:"jersey2-guice"` to find the current release version.
+
 ## Gradle
 
 ```

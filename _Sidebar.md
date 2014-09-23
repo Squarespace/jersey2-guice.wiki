@@ -1,4 +1,4 @@
-* User's Guide
+* [User's Guide](https://github.com/Squarespace/jersey2-guice/wiki)
   * [Gradle & Maven](https://github.com/Squarespace/jersey2-guice/wiki/Gradle-&-Maven)
   * [Available Injections](https://github.com/Squarespace/jersey2-guice/wiki/Available-Injections)
   * Examples

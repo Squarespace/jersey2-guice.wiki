@@ -1,6 +1,6 @@
 * User's Guide
   * [Gradle & Maven](https://github.com/Squarespace/jersey2-guice/wiki/Gradle-&-Maven)
-  * [Examples](https://github.com/Squarespace/jersey2-guice/wiki/Examples)
+  * Examples
     * [ServletContextListener](https://github.com/Squarespace/jersey2-guice/wiki/Examples#servletcontextlistener)
     * [ServiceLocatorGenerator (SPI)](https://github.com/Squarespace/jersey2-guice/wiki/Examples#servicelocatorgenerator-spi)
     * [Reflection](https://github.com/Squarespace/jersey2-guice/wiki/Examples#reflection)

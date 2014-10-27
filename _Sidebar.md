@@ -4,5 +4,5 @@
   * Examples
     * [ServletContextListener](https://github.com/Squarespace/jersey2-guice/wiki/Examples#servletcontextlistener)
     * [ServiceLocatorGenerator (SPI)](https://github.com/Squarespace/jersey2-guice/wiki/Examples#servicelocatorgenerator-spi)
-    * [Reflection](https://github.com/Squarespace/jersey2-guice/wiki/Examples#main)
+    * [main() method](https://github.com/Squarespace/jersey2-guice/wiki/Examples#main)
     * [AOP](https://github.com/Squarespace/jersey2-guice/wiki/Examples#aop)

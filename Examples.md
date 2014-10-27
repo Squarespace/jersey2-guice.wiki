@@ -1,4 +1,3 @@
-
 ```
 // Guice Module
 AbstractModule module = new AbstractModule() {
@@ -37,7 +36,7 @@ public class MyApplication extends JerseyServiceLocatorGeneratorSPI {
 }
 ```
 
-### Reflection
+### main() method
 
 ```
 public static void main(String[] args) {

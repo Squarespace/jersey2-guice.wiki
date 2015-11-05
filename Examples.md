@@ -1,4 +1,4 @@
-```
+```java
 // Guice Module
 AbstractModule module = new AbstractModule() {
   @Override
@@ -12,7 +12,7 @@ AbstractModule module = new AbstractModule() {
 
 ### ServletContextListener
 
-```
+```java
 public class MyApplication extends JerseyGuiceServletContextListener {
 
   @Override
@@ -24,7 +24,7 @@ public class MyApplication extends JerseyGuiceServletContextListener {
 
 ### ServiceLocatorGenerator (SPI)
 
-```
+```java
 META-INF/services/org.glassfish.hk2.extension.ServiceLocatorGenerator
   -> my.package.MyApplication
 public class MyApplication extends JerseyServiceLocatorGeneratorSPI {
@@ -38,7 +38,7 @@ public class MyApplication extends JerseyServiceLocatorGeneratorSPI {
 
 ### main() method
 
-```
+```java
 public static void main(String[] args) {
   ServiceLocator locator = BootstrapUtils.newServiceLocator();
   Injector injector = BootstrapUtils.newInjector(locator, Arrays.asList(module));
@@ -49,7 +49,7 @@ public static void main(String[] args) {
 }
 ```
 
-```
+```java
 @Path("/hello")
 public class MyResource {
 
@@ -68,7 +68,7 @@ public class MyResource {
 
 ### AOP
 
-```
+```java
 @Path("/my-resource")
 public class MyResource {
   @GET

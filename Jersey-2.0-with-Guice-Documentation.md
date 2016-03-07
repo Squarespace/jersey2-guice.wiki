@@ -6,6 +6,10 @@ This library uses two approaches to override HK2's own `ServiceLocatorGenerator`
 
 ## Simple Example
 
+HK2's `ServiceLocators` are the equivalent of Guice `Injectors`. There's one per `ApplicationHandler` (effectively one per Connector). Each locator has a name and they're numbered in the order of instantiation. The naming convention appears to be `"__HK2_Generated_0"` ... `"__HK2_Generated_N"`.
+
+In the following example we're saying that we want to override HK2's `0th` locator with Guice. This is perfectly fine code if you have something like a Jetty Embedded application with one Connector.
+
 ```java
 public static void main(String[] args) {
 
@@ -29,6 +33,8 @@ public static void main(String[] args) {
 ```
 
 ## More likely Example
+
+
 
 ```java
 public static void main(String[] args) {

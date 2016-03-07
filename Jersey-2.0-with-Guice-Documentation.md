@@ -71,5 +71,5 @@ public static void main(String[] args) {
 }
 ```
 
-## AOP
+## AOP with Guice
 

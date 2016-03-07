@@ -1,10 +1,12 @@
-# Introduction
+# Jersey 2.0 w/ Guice
+
+## Introduction
 
 Jersey/HK2 uses unfortunately SPIs and the Singleton pattern internally. Your code is effectively racing against the Servlet container's code and the first one to initialize HK2's `ServiceLocatorGenerator` inside its `ServiceLocatorFactory` wins.
 
 This library uses two approaches to override HK2's own `ServiceLocatorGenerator`. It first tries to use a SPI and if it can't it'll fall back to reflection to replace a `private static` field. Regardless of the approach it's still a race against the Servlet container.
 
-## Simple Example
+### Simple Example
 
 HK2's `ServiceLocators` are the equivalent of Guice `Injectors`. There's one per `ApplicationHandler` (effectively one per Connector). Each locator has a name and they're numbered in the order of instantiation. The naming convention appears to be `"__HK2_Generated_0"` ... `"__HK2_Generated_N"`.
 
@@ -32,7 +34,7 @@ public static void main(String[] args) {
 
 ```
 
-## Complex Example
+### Complex Example
 
 A more likely scenario is that you want to replace _all_ `"__HK2_Generated_*"` instances. For something like a Dropwizard environment it'd replace the locator for the service connector as well as the admin connector.
 
@@ -77,7 +79,7 @@ public static void main(String[] args) {
 }
 ```
 
-## AOP with Guice
+### AOP with Guice
 
 Please remember that Guice's AOP is only working with objects that were instantiated by Guice. The problem with HK2 is that it will instantiate an object on its own if it can.
 

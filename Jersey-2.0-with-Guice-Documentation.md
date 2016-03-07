@@ -32,9 +32,9 @@ public static void main(String[] args) {
 
 ```
 
-## More likely Example
+## Complex Example
 
-
+A more likely scenario is that you want to replace _all_ `"__HK2_Generated_*"` instances. For something like a Dropwizard environment it'd replace the locator for the service connector as well as the admin connector.
 
 ```java
 public static void main(String[] args) {
@@ -49,7 +49,7 @@ public static void main(String[] args) {
     }
   });
   
-  Injector injector = Guice.createInjector(modules);
+  final Injector parent = Guice.createInjector(modules);
   
   JerseyGuiceUtils.install(new ServiceLocatorGenerator() {
     @Override
@@ -68,7 +68,7 @@ public static void main(String[] args) {
         }
       });
       
-      return injector.createChildInjector(modules)
+      return parent.createChildInjector(modules)
           .getInstance(ServiceLocator.class);
     }
   });

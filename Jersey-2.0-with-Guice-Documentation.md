@@ -73,3 +73,15 @@ public static void main(String[] args) {
 
 ## AOP with Guice
 
+Please remember that Guice's AOP is only working with objects that were instantiated by Guice. The problem with HK2 is that it will instantiate an object on its own if it can.
+
+You can force HK2 to use Guice by simply adding bindings for these classes.
+
+```java
+new AbstractModule() {
+  @Override
+  protected void configure() {
+    bind(MyResource.class);
+  }
+};
+```

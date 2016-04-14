@@ -51,7 +51,7 @@ public static void main(String[] args) {
     }
   });
   
-  final Injector parent = Guice.createInjector(modules);
+  final Injector parentInjector = Guice.createInjector(modules);
   
   JerseyGuiceUtils.install(new ServiceLocatorGenerator() {
     @Override
@@ -70,7 +70,7 @@ public static void main(String[] args) {
         }
       });
       
-      return parent.createChildInjector(modules)
+      return parentInjector.createChildInjector(modules)
           .getInstance(ServiceLocator.class);
     }
   });
